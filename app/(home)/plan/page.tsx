@@ -10,27 +10,27 @@ export default function Plan() {
           Government has the ability and is required to collect indirect taxes, indirectly, through existing laws.
       </h2>
       <h2 className="flex flex-col font-semibold justify-center text-center ">
-          Tariffs places tax on consumption. The income taxes places the tax on production. 
+          Tariffs places taxes upon consumption. The income taxes places the tax on production. 
       </h2>
       <h2 className="flex flex-col font-semibold justify-center text-center ">
-          Once designed to tax the wealthy, the income tax is now a tax on the working class. 
+          Once designed to tax the wealthy, the income tax is now largely a tax on the working class. 
       </h2>
       <div className="m-1 items-center justify-items-center min-h-screen p-6 pb-2  sm:p-20]">
-      <p className="flex-row-reverse ">
-        The vast majority of Americans work hourly wages and paychecks of manual labor to make a living. Justice, logic, function, and practical
-        application that ALL indirect taxes be collected by indirect form and function. Countless trillions would be saved by not placing the onus of
+      <p className="flex m-2">
+        The vast majority of Americans work hourly wages and paychecks of manual labor to make a living. Justice, logic, and practical
+        application requires that ALL indirect taxes be collected by indirect form and function. Countless trillions would be saved by not placing the onus of
          collection on regular citizens of America, when all indirect taxes can and must follow the rule by collection AT the source which the law demands.
-         **Employment taxes** are within the power of Congress to collect, and the Constitution requires that all taxes be collected at the source.
+         Employment taxes are within the power of Congress to levy and collect, the Constitution requires that all taxes be collected at the source.
       </p>
     
-      <p>
+      <p className="flex m-2">
         Wages, salaries, and earnings by hourly labor are purchased by employers for their business. It is only fit, with respect to the law,
          that all employment taxes that need to be collected by employers who are purchasing the hours of labor and toil. This would relieve countless hours
          of human suffering filling out forms, collecting records and receipts, under pains of penalties, purjury, oath and criminal penalties 
          This is ghastly treatment to the vast majority of honest citizen Americans who are just making a living putting in countless hours of 
          toil in an economic environment with high costs and inflation.
       </p>
-      <p>
+      <p className="flex m-2">
         When employers deduct employment taxes before paying their employees they rightfully become the source of all of employment taxes that 
          collected, which is then passed onto whatever product or service of commerce. If collected at the source, employment taxes should require no further 
          action other than the business or corporation passing the taxes onward to the federal government.
@@ -39,10 +39,11 @@ export default function Plan() {
         1942 "Victory War Tax Act". Up until then, less than 2% of the population paid these "privilege taxes" or indirect excise taxes.
         <span>Any tax on labor is a tax on the cost of busnesses, and these taxes are passed on to the consumer.</span>
       </p>
-      <p>There is no need to place all the citizens into a compliane of 20,000 pages of rules when even all hours of human effort is a waste of 
+      <p className="flex m-2">
+        There is no need to place all the citizens into a compliane of 20,000 pages of rules when even all hours of human effort is a waste of 
         trillions of funds and hours of our lives filing out forms with anxiety.
       </p>
-      <p>
+      <p className="flex m-2">
         In forming the 16th Amendment Income Tax most of the wealth was in the top 1% was able to escape paying most taxes which seemed absurd at the time 
         when the government may need money in times of war or otherwise. The income tax was seen as a solution to tax wealth that had been able to 
         escape taxation through legal means. Most Americans at the time were common folk without much wealth and supported the idea that gross wealth ought 
@@ -50,16 +51,16 @@ export default function Plan() {
         This is a complaint during the debates into the formation of the income tax amendment to the Constitution in 1909 made by Senator Owen. :
       </p>
       <Link 
-        href="/docs/congressional-record1909/" 
+        href="/docs/congressional-record-1909/" 
         className="font-bold bg-gray-200 mt-6 mb-6 "
         target="_blank"
          > 
-         "The -most important need of the people of the United States of this 
+         "The most important need of the people of the United States of this 
           generation requires the abatement of the gigantic fortunes being piled up by successful monopoly, by successful stock jobbing, by skillful 
           appropriation under the protection of the law of all the opportunities of life, and which have brought about a grossly inequitable distribution 
-          of the proceeds of human labor and of the values created by the activities of men." (link here to that debate.)
+          of the proceeds of human labor and of the values created by the activities of men." (link here to read remarks.)
       </Link>    
-      <p>
+      <p className="flex m-2">
         However, in 1944, millions of individuals were introduced to paying income tax on wages. These workers now pay the bulk of federal 
         taxation, even though the original intent was to tax the wealthy. Taxes on wages have increased exponentially since 1944. Read: external 
         link showing in 1944 payroll taxes increase to now, to the bulk of all federal revenues: 

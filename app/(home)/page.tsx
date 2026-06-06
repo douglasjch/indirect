@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import Pict01 from '../../public/oppressive-taxes.jpg'
+import Pict01 from '../../public/Modernizing_the_American_Tax_Code.png'
 
 
 <link rel="icon" type="image/svg" />
@@ -39,9 +39,10 @@ export default function HomePage() {
             className="underline font-stretch-50% font-bold">
             A Plan & Constitutional Reasons to Collect Individual Income Taxes Indirectly
         </Link>
+        <div className="text-fd-muted-foreground mt-5"></div>
         <Image
           src={Pict01}
-          alt="Oppressive Taxes"
+          alt="Modernizing the American Tax Code"
           className="mx-auto bg-local bg-opacity-50 mb-4"
           width={500}
           height={500}
