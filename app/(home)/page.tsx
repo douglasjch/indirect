@@ -44,8 +44,7 @@ export default function HomePage() {
           src={Pict01}
           alt="Modernizing the American Tax Code"
           className="mx-auto bg-local bg-opacity-50 mb-4"
-          width={500}
-          height={500}
+          
           blurDataURL="data:..." 
           placeholder="blur"
   />
