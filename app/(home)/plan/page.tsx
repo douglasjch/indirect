@@ -41,7 +41,7 @@ export default function Plan() {
         1942 "Victory War Tax Act". Up until then, less than 2% of the population paid these "privilege taxes" or indirect excise taxes.
         <span>Any tax on labor is a tax on the cost of busnesses, and these taxes are passed on to the consumer.</span>
       </p>
-
+<p>
 
 Historically, early federal tax laws—including Social Security and Medicare (FICA) taxes—relied on withholding at the source as the standard method of collection.
 
@@ -67,7 +67,7 @@ The solution is to restore the original constitutional principle: collect indire
 
 Wage taxes should be collected once—by employers at the time of payment—so that wage earners can compete more effectively in an AI-driven global economy without being burdened by duplicative compliance.
 
-
+</p>
 
 
       <p className="flex m-2">
