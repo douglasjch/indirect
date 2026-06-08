@@ -30,24 +30,22 @@ export default function Plan() {
         prices of the goods and services they produce.
          If taxes on wages are fully collected at the source—by employers—individual wage earners would no longer need to file returns or keep extensive 
          records merely to prove compliance. This would save trillions of dollars and countless hours now spent filling out forms, maintaining receipts, 
-         and living under the constant threat of penalties, audits, and criminal sanctions for honest mistakes.
+         and living under the constant threat of penalties, audits, and criminal sanctions.
       </p>
       <p className="flex m-2">
         When employers deduct employment taxes before paying their employees they rightfully become the source of all of employment taxes that 
          collected, which is then passed onto whatever product or service of commerce. If collected at the source, employment taxes should require no further 
          action other than the business or corporation passing the taxes onward to the federal government.
         By collecting these taxes indirectly by way of employment taxes would relieve individuals from the burden of filing forms and lists and compliance. This was the case with early tax laws, including Social 
-        Security and Medicare taxes (FICA taxes). US tax policy history that withholding taxes at the source was the standard procedure until the 
-        1942 "Victory War Tax Act". Up until then, less than 2% of the population paid these "privilege taxes" or indirect excise taxes.
-        <span>Any tax on labor is a tax on the cost of busnesses, and these taxes are passed on to the consumer.</span>
+        Security and Medicare taxes (FICA taxes). 
+          
       </p>
+      <span>Any tax on labor is ultimately a tax on business costs and is passed on to consumers in the form of higher prices.</span>
 <p>
 
 Historically, early federal tax laws—including Social Security and Medicare (FICA) taxes—relied on withholding at the source as the standard method of collection.
 
-Until the 1942 “Victory Tax Act,” fewer than 2 percent of Americans paid these “privilege” or excise-type taxes directly, and most revenue came from taxes on wealth, corporate profits, and specific activities.
-
-Any tax on labor is ultimately a tax on business costs and is passed on to consumers in the form of higher prices.
+Until the 1942 “Victory Tax Act,” fewer than 2 percent of Americans paid income taxes, where most revenue came from taxes on wealth, corporate profits, and specific activities.
 
 Forcing every wage earner to navigate a tax code sprawling across tens of thousands of pages wastes enormous time and resources, generates anxiety, and diverts human effort from productive work.
 
@@ -56,7 +54,8 @@ When the 16th Amendment was proposed, much of the nation’s wealth was concentr
 The income tax was presented as a way to ensure that large accumulations of wealth contributed a fair share to the cost of government, especially when public spending helped to protect and sustain those fortunes.
 
 Senator Owen and others warned that untaxed monopolies and speculative fortunes were producing an inequitable distribution of the fruits of human labor.
-
+</p>
+<p>
 Yet beginning in 1944, millions of wage earners were brought into the income tax system.
 
 Since then, wage earners have come to shoulder the bulk of federal income tax collections, even though the original political justification focused on taxing concentrated wealth.
